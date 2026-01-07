@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Google AI Summary Hider",
+  "version": "0.1.0",
+  "description": "Hides the Google AI summary.",
+  "permissions": [
+    "https://www.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/search*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
